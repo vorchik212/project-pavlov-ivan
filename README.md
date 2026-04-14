@@ -27,3 +27,11 @@
 >>>>>>> feature/add-contact-page
 dssss
 
+1\. 
+
+&#x20;  ```bash
+
+&#x20;  cd C:\\Users\\Piratik\\Desktop\\project
+
+
+
